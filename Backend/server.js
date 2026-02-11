@@ -16,7 +16,7 @@ const app = express();
 
 // CORS configuration
 app.use(cors({
-    origin: process.env.FRONTEND_URL || 'http://localhost:3000',
+    origin: process.env.FRONTEND_URL || 'https://shauryaastra-frontend-demo.vercel.app',
     credentials: true
 }));
 

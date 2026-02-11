@@ -97,7 +97,7 @@ const CaseDetail = () => {
 
   const generateReport = async () => {
     try {
-      const response = await fetch(`${process.env.REACT_APP_API_BASE_URL || 'http://localhost:5000/api'}/reports/case/${id}/pdf`, {
+      const response = await fetch(`${process.env.REACT_APP_API_BASE_URL || 'https://shauryaastra-backend.onrender.com/api'}/reports/case/${id}/pdf`, {
         method: 'POST',
         headers: {
           'Authorization': `Bearer ${localStorage.getItem('token')}`,

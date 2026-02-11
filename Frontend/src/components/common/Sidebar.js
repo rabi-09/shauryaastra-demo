@@ -27,9 +27,9 @@ const Sidebar = ({ open, setOpen }) => {
     { name: 'Cases', href: '/cases', icon: FileText, roles: ['IO', 'IIC', 'SDPO', 'SP'] },
     { name: 'Evidence', href: '/evidence', icon: Shield, roles: ['IO', 'IIC', 'SDPO'] },
     { name: 'Reports', href: '/reports', icon: BarChart3, roles: ['IIC', 'SDPO', 'SP'] },
-    { name: 'Analyzer', href: 'http://127.0.0.1:5000/', icon: Cpu, roles: ['IIC', 'IO', 'SP'] },
-    { name: 'Emergency SOS', href: 'http://localhost:3001/admin', icon: Siren, roles: ['IIC', 'IO'] },
-    { name: 'Private Meeting', href: 'http://localhost:3003/', icon: Video , roles: ['SP'] },
+    { name: 'Analyzer', href: 'https://shauryaastra-analyzer-live.onrender.com', icon: Cpu, roles: ['IIC', 'IO', 'SP'] },
+    { name: 'Instant Help', href: 'https://shauryaastra-instanthelp-demo.onrender.com/admin', icon: Siren, roles: ['IIC', 'IO'] },
+    // { name: 'Private Meeting', href: 'http://localhost:3003/', icon: Video , roles: ['SP'] },
 
   ];
 

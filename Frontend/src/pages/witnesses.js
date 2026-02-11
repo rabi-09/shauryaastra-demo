@@ -22,7 +22,7 @@ import {
 } from 'lucide-react';
 
 // API Configuration
-const API_BASE_URL = 'http://localhost:5000/api';
+const API_BASE_URL = 'https://shauryaastra-backend.onrender.com/api';
 
 // Helper function to handle API responses
 const handleApiResponse = async (response) => {
